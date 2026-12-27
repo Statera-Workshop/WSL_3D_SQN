@@ -1,0 +1,17 @@
+{
+ "name": "wsl4_sqn",
+ "group": "P4_WSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the weak-label-only reference",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.5332,
+ "chance": 0.5039,
+ "first10_loss": 0.45289,
+ "last10_loss": 0.00017,
+ "gpu_h": 0.292,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 05:07",
+ "notes": "SQN (Hu et al. 2022): labelled points query the features of every encoder level by interpolation, an MLP classifies the concatenation. Workshop: voxel encoder instead of RandLA-Net; class IoU [0.97, 0.588, 0.297, 0.278], reference [0.964, 0.57, 0.267, 0.214]; 8000 steps, batch 8, 35147 labelled points; peak VRAM 4.0 GiB; seed 777"
+}
